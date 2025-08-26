@@ -1,0 +1,80 @@
+* {
+box-sizing: border-box;
+}
+body{ 
+    background-color:grey;
+}
+h1{
+    background-color:bisque;
+    opacity:0.9
+    text-shadow:2px 2px 5px red;
+    font-family:arial, helvetica, sans-serif;
+}
+#fish{
+    border:6px;
+    border:7px solid violet;
+    line-height:-2px;
+    word-spacing:10px;
+    font-style: normal;
+    font-weight:bold;
+    font-variant:small-caps;
+}
+#games{
+    text-align:center;
+    text-decoration-line:underline;
+    text-decoration-color:blue
+    text-dec
+    text-transform=uppercasde
+    letter-spacing:2px
+}
+#dance{
+    width: 50%
+    float:right;
+}
+#gamer{
+    width:25%
+}
+#class{
+    width:25%
+}
+#me{
+    width:50%
+}
+#fun{
+    width:25%
+}
+h1{
+    text-decoration-line:inline;
+    text-decoration-color: blue;
+    text-decoration-style: wavy;
+
+}
+a{
+    text-decoration:none
+}
+    table{
+        border:2px dashed;
+    width: 100%;
+    border-collapse: collapse;
+    height: 100px;
+    text-align: center;
+    vertical-align: middle;
+    padding:55px;
+    border-bottom:1px solid blue
+    }
+    tr:hover{
+        background-color:beige;
+    }
+    tr:nth-child(even){
+        background-color:bisque;
+    }
+    div.fixed{
+        position:fixed;
+        top:12px;
+        right:0;
+        width:200px;
+        z-index:-1;
+    }
+    .clearfix{
+        overflow:auto;
+    }
